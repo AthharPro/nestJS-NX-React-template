@@ -5,7 +5,7 @@ import path from 'path';
 
 export default defineConfig(() => ({
   root: import.meta.dirname,
-  cacheDir: '../node_modules/.vite/ui',
+  cacheDir: '../../node_modules/.vite/ui',
   server: {
     port: 4200,
     host: 'localhost',
